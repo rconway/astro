@@ -1,2 +1,2 @@
 
-https://docs.astro.build/en/tutorial/1-setup/3/
+https://docs.astro.build/en/tutorial/4-layouts/
